@@ -15,8 +15,6 @@ Data cleaning, visualization, and a Random Forest model to predict penguin speci
 
 ## Key findings
 - The model reached 100% accuracy on the test set (1.0)
-- [Add: your cross-validation average, if you ran it]
-- [Add: which species is heaviest, or one finding from your charts]
 
 ## Tools
 Python, pandas, matplotlib, seaborn, scikit-learn
