@@ -22,4 +22,4 @@ Data cleaning, visualization, and a Random Forest model to predict penguin speci
 Python, pandas, matplotlib, seaborn, scikit-learn
 
 ## Files
-- `your_notebook_name.ipynb`: the full notebook with code, charts, and explanations
+- `Penguins.ipynb`: the full notebook with code, charts, and explanations
